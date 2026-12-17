@@ -118,10 +118,4 @@ Open `http://localhost:5173`, upload a PDF, and click **Run Benchmark (100)** to
 
 GitHub: [@chamartisreekar-279](https://github.com/chamartisreekar-279)
 
-After saving, run:
 
-```
-git add README.md
-git commit -m "Update README for local setup"
-git push
-```
